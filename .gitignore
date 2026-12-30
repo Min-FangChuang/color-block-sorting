@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv*/
+.env*
+*.safetensors
+*.mp4
+*.zip
+*.log
+Advanced/policy_eval*/
+Advanced/sort_records/
+outputs/
+checkpoints/
+datasets/

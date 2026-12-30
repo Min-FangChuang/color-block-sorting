@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "all": {
+      "total": 60,
+      "wins": 28,
+      "lifts": 29
+    },
+    "A": {
+      "total": 15,
+      "wins": 8,
+      "lifts": 9
+    },
+    "B": {
+      "total": 15,
+      "wins": 8,
+      "lifts": 8
+    },
+    "C": {
+      "total": 15,
+      "wins": 6,
+      "lifts": 6
+    },
+    "D": {
+      "total": 15,
+      "wins": 6,
+      "lifts": 6
+    }
+  },
+  "outer": {
+    "all": {
+      "total": 60,
+      "wins": 30,
+      "lifts": 38
+    },
+    "A": {
+      "total": 15,
+      "wins": 8,
+      "lifts": 11
+    },
+    "B": {
+      "total": 15,
+      "wins": 9,
+      "lifts": 10
+    },
+    "C": {
+      "total": 15,
+      "wins": 6,
+      "lifts": 8
+    },
+    "D": {
+      "total": 15,
+      "wins": 7,
+      "lifts": 9
+    }
+  }
+}

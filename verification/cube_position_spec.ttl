@@ -1,0 +1,26 @@
+
+@prefix cp:   <http://taica.course/cp/ontology#> .
+@prefix spec: <http://taica.course/cp/spec/mine#> .
+
+spec:object_pose_axis a cp:ObjectPoseAxis .
+
+spec:object_pose_axis cp:hasRequirement spec:sort_cube_requirement .
+
+spec:sort_cube_requirement a cp:ObjectPositionRequirement ;
+    cp:hasTaskObject spec:sort_cube ;
+    cp:hasAreaConfiguration spec:sort_cube_area ;
+
+    cp:minEpisodesPerCell 16 .
+
+spec:sort_cube a cp:TaskObject ;
+    cp:name "sort_cube" .
+
+spec:sort_cube_area a cp:AreaConfiguration ;
+    cp:hasCoverageGrid spec:sort_cube_grid ;
+
+    cp:areaXMin 3.27 ; cp:areaXMax 3.33 ;
+    cp:areaYMin 0.77 ; cp:areaYMax 0.83 .
+
+spec:sort_cube_grid a cp:CoverageGrid ;
+    cp:numCellW 5 ; cp:numCellH 5 .
+

@@ -1,0 +1,44 @@
+{
+  "ood": {
+    "all": {
+      "total": 60,
+      "wins": 5,
+      "lifts": 8
+    },
+    "A": {
+      "total": 15,
+      "wins": 1,
+      "lifts": 2
+    },
+    "B": {
+      "total": 15,
+      "wins": 2,
+      "lifts": 2
+    },
+    "C": {
+      "total": 15,
+      "wins": 1,
+      "lifts": 2
+    },
+    "D": {
+      "total": 15,
+      "wins": 1,
+      "lifts": 2
+    }
+  },
+  "paired_changes": {
+    "win_to_loss": 28,
+    "loss_to_loss": 27,
+    "win_to_win": 2,
+    "loss_to_win": 3
+  },
+  "status": {
+    "NO_CLOSE": 16,
+    "NO_LIFT": 36,
+    "PASS": 5,
+    "NEVER_OVER_GOAL": 3
+  },
+  "outer_reference": "30/60",
+  "all_in_range_reference": "58/120",
+  "delta_vs_outer_pp": -41.67
+}
